@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Text Customizer",
+  "version": "1.0",
+  "description": "انگریزی، اردو اور عربی کے لیے کسٹم فونٹس، کلر اور سائز کنٹرول۔",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    /* بنیادی سیٹنگز */
+    body { 
+      width: 320px; 
+      padding: 15px; 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      background-color: #f4f7f6; 
+      color: #333; 
+      margin: 0; 
+    }
+    
+    /* ہیڈر کا ڈیزائن */
+    .header { 
+      text-align: center; 
+      margin-bottom: 20px; 
+      padding-bottom: 10px; 
+      border-bottom: 2px solid #007bff; 
+    }
+    .header h3 { 
+      margin: 0; 
+      color: #007bff; 
+      font-size: 20px; 
+      font-weight: bold;
+    }
+
+    /* لیبل اور ان پٹ کا ڈیزائن */
+    .form-group { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      margin-bottom: 15px; 
+    }
+    label { 
+      font-size: 14px; 
+      font-weight: 600; 
+      color: #444; 
+    }
+    
+    select, input[type="number"], input[type="color"] { 
+      width: 55%; 
+      padding: 6px 8px; 
+      border: 1px solid #ccc; 
+      border-radius: 5px; 
+      font-size: 13px; 
+      outline: none; 
+      transition: border 0.3s; 
+      font-family: inherit;
+    }
+    select:focus, input:focus { 
+      border-color: #007bff; 
+    }
+    input[type="color"] { 
+      padding: 2px; 
+      height: 32px; 
+      cursor: pointer; 
+    }
+
+    /* خوبصورت بٹنز */
+    .btn { 
+      cursor: pointer; 
+      border: none; 
+      padding: 12px; 
+      border-radius: 6px; 
+      width: 100%; 
+      font-weight: bold; 
+      font-size: 15px; 
+      transition: all 0.3s ease; 
+      margin-top: 10px;
+    }
+    .btn-apply { 
+      background: linear-gradient(135deg, #007bff, #0056b3); 
+      color: white;
+      box-shadow: 0 4px 6px rgba(0, 123, 255, 0.2); 
+    }
+    .btn-apply:hover { 
+      background: linear-gradient(135deg, #0056b3, #003d82); 
+      box-shadow: 0 6px 8px rgba(0, 123, 255, 0.3); 
+    }
+    .btn-reset { 
+      background: #ffffff; 
+      color: #dc3545; 
+      border: 1px solid #dc3545; 
+    }
+    .btn-reset:hover { 
+      background: #dc3545; 
+      color: white; 
+    }
+
+    /* تیار کنندہ (Developer) کے نام کا اسٹائل */
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #666;
+      border-top: 1px solid #ddd;
+      padding-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h3>Text Customizer</h3>
+  </div>
+
+  <div class="form-group">
+    <label>English Font</label>
+    <select id="engFont">
+      <option value="Times New Roman">Times New Roman</option>
+      <option value="Arial">Arial</option>
+      <option value="Georgia">Georgia</option>
+    </select>
+  </div>
+  
+  <div class="form-group">
+    <label>Urdu Font</label>
+    <select id="urduFont">
+      <option value="Jameel Noori Nastaleeq">Jameel Noori Nastaleeq</option>
+      <option value="Nafees Web Naskh">Nafees Web Naskh</option>
+    </select>
+  </div>
+  
+  <div class="form-group">
+    <label>Arabic Font</label>
+    <select id="arabicFont">
+      <option value="Traditional Arabic">Traditional Arabic</option>
+      <option value="Amiri">Amiri</option>
+      <option value="KFGQPC Uthmanic Script HAFS">KFGQPC Uthmanic</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Size (px)</label>
+    <input type="number" id="fontSize" value="22">
+  </div>
+  
+  <div class="form-group">
+    <label>Line Spacing</label>
+    <input type="number" id="lineSpacing" step="0.1" value="2.0">
+  </div>
+  
+  <div class="form-group">
+    <label>Font Color</label>
+    <input type="color" id="fontColor" value="#000000">
+  </div>
+
+  <button id="applyBtn" class="btn btn-apply">Apply Changes</button>
+  <button id="resetBtn" class="btn btn-reset">Reset</button>
+
+  <div class="footer">
+    Developed by Muhammad Muaz Mansoor
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
